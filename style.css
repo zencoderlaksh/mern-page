@@ -1,0 +1,11 @@
+/* CSS Boilerplate Code here, everytime you create this file, do write it by default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
